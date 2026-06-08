@@ -13,7 +13,7 @@ from anthropic import Anthropic
 # ─── Page config ───────────────────────────────────────────────────────────────
 st.set_page_config(
     page_title="多模态智能体测评系统",
-    page_icon="🧠",
+    page_icon="SICNU",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -129,8 +129,8 @@ st.markdown("""
 # ─── Users ─────────────────────────────────────────────────────────────────────
 USERS = {
     "admin":   {"password": "admin123",   "role": "管理员",  "name": "系统管理员"},
-    "teacher1":{"password": "teacher123", "role": "教师",    "name": "张老师"},
-    "student1":{"password": "student123", "role": "学生",    "name": "李同学"},
+    "teacher1":{"password": "teacher123", "role": "教师",    "name": "YYY 老师"},
+    "student1":{"password": "student123", "role": "学生",    "name": "YYY 同学"},
 }
 
 # ─── DACR scoring weights ───────────────────────────────────────────────────────
