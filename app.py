@@ -13,7 +13,7 @@ from anthropic import Anthropic
 # ─── Page config ───────────────────────────────────────────────────────────────
 st.set_page_config(
     page_title="多模态智能体测评系统",
-    page_icon="SICNU",
+    page_icon="🧠",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -191,7 +191,7 @@ init_state()
 def login_page():
     st.markdown("""
     <div class="login-card">
-      <h2>SICNU 多模态智能体测评</h2>
+      <h2>🧠 多模态智能体测评</h2>
       <p style="text-align:center;color:#64748B;margin-bottom:28px;">
         物理师范生人机协同教学能力测评平台
       </p>
@@ -896,10 +896,7 @@ def eval_page():
                     "等级": "优秀" if overall >= 85 else "良好" if overall >= 75 else "及格" if overall >= 60 else "待改进",
                 })
             df = pd.DataFrame(rows)
-            st.dataframe(
-                df.style.background_gradient(subset=["综合得分"], cmap="Blues"),
-                use_container_width=True, hide_index=True,
-            )
+            st.dataframe(df, use_container_width=True, hide_index=True)
             if len(results) >= 2:
                 st.markdown('<div class="section-title">📈 历次得分趋势</div>', unsafe_allow_html=True)
                 trend_df = pd.DataFrame([{
